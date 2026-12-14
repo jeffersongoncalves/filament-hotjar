@@ -22,8 +22,8 @@
         }
     ],
     "require": {
-        "php": "^8.2",
-        "jeffersongoncalves/filament-analytics-core": "^3.1",
+        "php": "^8.3",
+        "jeffersongoncalves/filament-analytics-core": "^4.0",
         "jeffersongoncalves/laravel-hotjar": "^1.0"
     },
     "require-dev": {
